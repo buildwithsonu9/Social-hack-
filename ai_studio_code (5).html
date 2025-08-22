@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Surprise</title>
+    <style>
+        /* Google Fonts से एक अच्छा फ़ॉन्ट इम्पोर्ट करें */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        /* बेसिक स्टाइलिंग */
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f4f4f9;
+            flex-direction: column; /* ऊपर और नीचे विज्ञापन के लिए फ्लेक्स दिशा बदलें */
+        }
+        
+        .ad-container {
+            width: 100%;
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        /* पेज के लिए कार्ड जैसा लेआउट */
+        .page {
+            display: none; /* शुरू में सभी पेज छिपे हुए हैं */
+            flex-direction: column;
+            align-items: center;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            animation: fadeIn 0.5s ease-in-out;
+            margin: 20px 0; /* विज्ञापनों से थोड़ी दूरी बनाने के लिए */
+        }
+        
+        /* फेड-इन एनिमेशन */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* हेडिंग के लिए स्टाइल */
+        h1 {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            color: #666;
+            font-size: 1.1em;
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+
+        /* इनपुट फील्ड की स्टाइलिंग */
+        input {
+            padding: 12px;
+            font-size: 1em;
+            margin-bottom: 20px;
+            width: calc(100% - 24px);
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+        }
+        input:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        /* बटन की स्टाइलिंग */
+        button {
+            padding: 12px 30px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            background-color: #007bff;
+            color: white;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        }
+
+        /* पहला पेज दिखाने के लिए */
+        .active {
+            display: flex;
+        }
+        
+        /* पेज 1 के लिए खास स्टाइल */
+        #page1 h1 {
+            font-size: 2.5em;
+        }
+        #page1 .prize-amount {
+            font-size: 2.2em;
+            font-weight: 700;
+            color: #28a745;
+            margin: 10px 0;
+        }
+        
+        /* पेज 4 के लिए खास स्टाइल */
+        #page4 h1 {
+            color: #d9534f;
+        }
+        #page4 button {
+            background-color: #d9534f;
+        }
+        #page4 button:hover {
+             box-shadow: 0 4px 15px rgba(217, 83, 79, 0.4);
+        }
+
+        /* पेज 5 के लिए खास स्टाइल */
+        #page5 h1 {
+            color: #ff9800;
+        }
+        
+        /* पेज के अंदर वाले विज्ञापन के लिए कंटेनर */
+        .page-ad-container {
+            margin-top: 25px; /* ऊपर के कंटेंट से दूरी बनाने के लिए */
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- सबसे ऊपर का विज्ञापन (पहला कोड) -->
+    <div class="ad-container">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '3b3baa6cf3f65c930bee58996e98d231',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/3b3baa6cf3f65c930bee58996e98d231/invoke.js"></script>
+    </div>
+
+    <!-- पेज 1: You won 20000 -->
+    <div id="page1" class="page active">
+        <h1>🎉 Congratulations! 🎉</h1>
+        <p>You have won</p>
+        <div class="prize-amount">₹20,000</div>
+        <button onclick="showPage('page2')">Click Here</button>
+        <!-- नया विज्ञापन (दूसरा कोड) -->
+        <div class="page-ad-container">
+            <script type='text/javascript' src='//pl27337174.profitableratecpm.com/2f/76/56/2f7656d38b23135589fe0e7cdc2233a2.js'></script>
+        </div>
+    </div>
+
+    <!-- पेज 2: Enter your name -->
+    <div id="page2" class="page">
+        <h1>Enter Your Name</h1>
+        <p>Please provide your name to proceed.</p>
+        <input type="text" placeholder="e.g., John Doe">
+        <button onclick="showPage('page3')">Continue</button>
+    </div>
+
+    <!-- पेज 3: Create password -->
+    <div id="page3" class="page">
+        <h1>Create Password</h1>
+        <p>Secure your account with a password.</p>
+        <input type="password" placeholder="Create a strong password">
+        <button onclick="showPage('page4')">Continue</button>
+    </div>
+
+    <!-- पेज 4: Your phone is hacked -->
+    <div id="page4" class="page">
+        <h1>⚠️ WARNING ⚠️</h1>
+        <p>Your Phone Is Hacked</p>
+        <button onclick="showPage('page5')">Recover</button>
+    </div>
+
+    <!-- पेज 5: You got pranked -->
+    <div id="page5" class="page">
+        <h1>You Got Pranked! 😜</h1>
+        <p>Don't worry, your phone is safe.</p>
+        <!-- नया विज्ञापन (दूसरा कोड) -->
+        <div class="page-ad-container">
+            <script type='text/javascript' src='//pl27337174.profitableratecpm.com/2f/76/56/2f7656d38b23135589fe0e7cdc2233a2.js'></script>
+        </div>
+    </div>
+
+    <script>
+        let currentPage = 'page1';
+
+        function showPage(pageId) {
+            // पुराने पेज को छिपा दें
+            document.getElementById(currentPage).classList.remove('active');
+            
+            // नए पेज को दिखाएँ
+            document.getElementById(pageId).classList.add('active');
+            
+            // वर्तमान पेज को अपडेट करें
+            currentPage = pageId;
+        }
+    </script>
+    
+    <!-- सबसे नीचे का विज्ञापन (पहला कोड) -->
+    <div class="ad-container">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '3b3baa6cf3f65c930bee58996e98d231',
+                'format' : 'iframe',
+                'height' : 50,
+                'width' : 320,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/3b3baa6cf3f65c930bee58996e98d231/invoke.js"></script>
+    </div>
+
+</body>
+</html>
